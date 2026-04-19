@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pageTitle">Educational Website for first year Nursing Students about Aging & Elderly Care</title>
+    <meta name="description"
+        content="A professional educational resource for first-year nursing students to learn about aging and elderly care.">
+
+    <!-- Google Fonts: Poppins & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="nursing-theme">
+    <!-- Heartbeat Preloader -->
+    <div id="preloader">
+        <div class="heartbeat-loader">
+            <svg viewBox="0 0 100 100">
+                <path d="M10 50 L35 50 L45 20 L55 80 L65 50 L90 50" stroke="var(--primary)" stroke-width="3"
+                    fill="none" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span data-i18n="logoPart1">ElderCare</span><span data-i18n="logoPart2">Hub</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about" data-i18n="navAbout">About</a></li>
+                    <li><a href="#pre-assessment" data-i18n="navAssessment">Assessment</a></li>
+                    <li><a href="#learning" data-i18n="navModules">Modules</a></li>
+                    <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+                    <li><a href="#reviews" data-i18n="navReviews">Reviews</a></li>
+                    <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="lang-toggle" class="btn-lang" data-i18n="langToggle">عربي</button>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun-icon" class="hidden" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <div class="hamburger">
+                    <div class="line"></div>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-container fade-in-section">
+                <div class="hero-text">
+                    <h1 data-i18n="heroTitle">Educational Website for first year Nursing Students about Aging & Elderly
+                        Care</h1>
+                    <p data-i18n="heroDesc">Raise your awareness, explore engaging high-quality educational videos, and
+                        deepen your knowledge of elderly care.</p>
+                    <div class="hero-buttons">
+                        <a href="#learning" class="btn btn-primary" data-i18n="btnStart">Start Learning</a>
+                        <a href="#pre-assessment" class="btn btn-secondary" data-i18n="btnAssessment">Take
+                            Pre-Assessment</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <!-- Dynamic Image Slot: You can replace 'hero-image.jpg' with the image you uploaded -->
+                    <img src="images/hero-image.jpg" alt="Elderly care" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container fade-in-section">
+                <h2 class="section-title" data-i18n="aboutTitle">Why Study Aging?</h2>
+                <p class="section-subtitle" data-i18n="aboutSubtitle">Understanding gerontology is critical for
+                    providing compassionate and effective care.</p>
+
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M3 3v18h18" />
+                                <path d="m19 9-5 5-4-4-3 3" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="aboutNeed">The Growing Need</h3>
+                        <p data-i18n="aboutNeedDesc">With global life expectancy rising, older adults are forming a
+                            major demographic in healthcare. You will encounter elderly patients in almost every
+                            specialty.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="aboutCare">Specialized Care</h3>
+                        <p data-i18n="aboutCareDesc">Aging brings specific physiological and psychological changes.
+                            Learning this helps separate normal aging from actual signs of illness, preventing
+                            misdiagnosis.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="m4 6 8-4 8 4-8 4-8-4z" />
+                                <path d="M12 10v12" />
+                                <path d="M2 18h20" />
+                            </svg>
+                        </div>
+                        <h3 data-i18n="aboutHelp">How We Help</h3>
+                        <p data-i18n="aboutHelpDesc">This platform simplifies complex concepts into bite-sized videos
+                            and interactive quizzes, reinforcing your understanding every step of the way.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pre-Assessment Section -->
+        <section id="pre-assessment" class="pre-assessment section-padding light-bg">
+            <div class="container fade-in-section">
+                <h2 class="section-title" data-i18n="assessmentTitle">Check Your Knowledge</h2>
+                <p class="section-subtitle" data-i18n="assessmentSubtitle">Take this quick pre-assessment before diving
+                    into our learning materials.</p>
+
+                <form id="pre-assessment-form" class="assessment-form">
+                    <div class="form-group">
+                        <label data-i18n="q1">1. Which of the following is considered a normal physiological aging
+                            process?</label>
+                        <select required>
+                            <option value="" data-i18n="selectDefault">Select an answer...</option>
+                            <option value="a" data-i18n="q1o1">Severe dementia and memory loss</option>
+                            <option value="b" data-i18n="q1o2">Decreased elasticity of blood vessels</option>
+                            <option value="c" data-i18n="q1o3">Chronic and severe joint pain</option>
+                            <option value="d" data-i18n="q1o4">Total loss of nutrient absorption</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="q2">2. What is the most common cause of non-fatal injuries in older
+                            adults?</label>
+                        <select required>
+                            <option value="" data-i18n="selectDefault">Select an answer...</option>
+                            <option value="a" data-i18n="q2o1">Burns</option>
+                            <option value="b" data-i18n="q2o2">Motor vehicle accidents</option>
+                            <option value="c" data-i18n="q2o3">Falls</option>
+                            <option value="d" data-i18n="q2o4">Poisoning</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="q3">3. How does the respiratory system change as a person ages?</label>
+                        <select required>
+                            <option value="" data-i18n="selectDefault">Select an answer...</option>
+                            <option value="a" data-i18n="q3o1">Increased vital capacity</option>
+                            <option value="b" data-i18n="q3o2">Decreased cough reflex</option>
+                            <option value="c" data-i18n="q3o3">Thinner mucus production</option>
+                            <option value="d" data-i18n="q3o4">Increased lung elasticity</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="q4">4. What is a key sign of delirium rather than dementia?</label>
+                        <select required>
+                            <option value="" data-i18n="selectDefault">Select an answer...</option>
+                            <option value="a" data-i18n="q4o1">Gradual onset over months or years</option>
+                            <option value="b" data-i18n="q4o2">Sudden onset of confusion</option>
+                            <option value="c" data-i18n="q4o3">Irreversible cognitive decline</option>
+                            <option value="d" data-i18n="q4o4">Steady progressive memory loss</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="q5">5. What strategy is effective for combating osteoporosis
+                            complications?</label>
+                        <select required>
+                            <option value="" data-i18n="selectDefault">Select an answer...</option>
+                            <option value="a" data-i18n="q5o1">Complete bed rest</option>
+                            <option value="b" data-i18n="q5o2">Weight-bearing exercises and calcium</option>
+                            <option value="c" data-i18n="q5o3">High sodium diet</option>
+                            <option value="d" data-i18n="q5o4">Avoiding all physical activity</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn" data-i18n="btnSubmit">Submit
+                        Pre-Assessment</button>
+                    <div id="pre-assessment-result" class="result-message hidden"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Learning Sections -->
+        <section id="learning" class="learning section-padding">
+            <div class="container">
+                <h2 class="section-title fade-in-section" data-i18n="modulesTitle">Educational Content</h2>
+                <p class="section-subtitle fade-in-section" data-i18n="modulesSubtitle">Explore our core modules
+                    designed specifically for nursing students. Watch the videos and test your knowledge!</p>
+
+                <!-- Category 1: Physiological -->
+                <div class="category fade-in-section">
+                    <h3 class="category-title" data-i18n="mod1Title">Module 1: Physiological Changes in Aging</h3>
+                    <div class="video-grid" id="physio-grid">
+                        <!-- Content Injected via JS -->
+                    </div>
+                </div>
+
+                <!-- Category 2: Problems -->
+                <div class="category fade-in-section">
+                    <h3 class="category-title" data-i18n="mod2Title">Module 2: Common Problems in the Elderly</h3>
+                    <div class="video-grid" id="problems-grid">
+                        <!-- Content Injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress / Motivation Section -->
+        <section class="motivation section-padding light-bg text-center">
+            <div class="container fade-in-section">
+                <h2 class="section-title" data-i18n="motivationTitle">Track Your Progress!</h2>
+                <p class="section-subtitle" style="margin-bottom: 30px;" data-i18n="motivationSubtitle">Every video you
+                    watch and quiz you complete brings you one step closer to becoming a compassionate, knowledgeable
+                    nurse.</p>
+
+                <div class="progress-container">
+                    <div class="progress-label">
+                        <span data-i18n="learningProgress">Learning Progress</span>
+                        <span id="progress-percent">0%</span>
+                    </div>
+                    <div class="progress-bar-wrapper">
+                        <div id="main-progress-bar" class="progress-bar-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <div class="container fade-in-section">
+                <h2 class="section-title" data-i18n="projectsTitle">My Projects</h2>
+                <p class="section-subtitle" data-i18n="projectsSubtitle">A showcase of my professional work in web
+                    development and beyond.</p>
+
+                <!-- WordPress Projects -->
+                <div class="category">
+                    <h3 class="category-title" data-i18n="wpProjects">WordPress Projects</h3>
+                    <div class="video-grid" id="wp-projects-grid">
+                        <!-- Projects injected via JS -->
+                    </div>
+                </div>
+
+                <!-- Other Projects -->
+                <div class="category">
+                    <h3 class="category-title" data-i18n="otherProjects">Other Projects</h3>
+                    <div class="video-grid" id="other-projects-grid">
+                        <!-- Projects injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Panel (Hidden by default) -->
+        <section id="admin-panel" class="admin-panel section-padding hidden">
+            <div class="container fade-in-section">
+                <h2 class="section-title" data-i18n="adminTitle">Admin Panel - Add Project</h2>
+                <div class="assessment-form">
+                    <form id="add-project-form">
+                        <div class="form-group">
+                            <label data-i18n="projTitle">Project Title</label>
+                            <input type="text" id="proj-title" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="projDesc">Project Description</label>
+                            <textarea id="proj-desc" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="projImage">Project Image (Optional)</label>
+                            <input type="file" id="proj-image" accept="image/*">
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="projCategory">Category</label>
+                            <select id="proj-category" required>
+                                <option value="wordpress" data-i18n="wpProjects">WordPress Projects</option>
+                                <option value="other" data-i18n="otherProjects">Other Projects</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn" data-i18n="btnAddProject">Add Project</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="reviews section-padding light-bg">
+            <div class="container fade-in-section">
+                <h2 class="section-title" data-i18n="reviewsTitle">Customer Reviews</h2>
+                <p class="section-subtitle" data-i18n="reviewsSubtitle">What people say about our services and educational
+                    content.</p>
+
+                <div class="reviews-container">
+                    <div id="reviews-display" class="reviews-grid">
+                        <!-- Reviews displayed here -->
+                    </div>
+                    
+                    <div class="add-review-box">
+                        <h3 data-i18n="addReview">Share Your Thoughts</h3>
+                        <form id="review-form" class="review-form">
+                            <div class="form-group">
+                                <label data-i18n="labelName">Full Name</label>
+                                <input type="text" id="review-name" required placeholder="Your Name" data-i18n-placeholder="phName">
+                            </div>
+                            <div class="form-group">
+                                <label data-i18n="ratingLabel">Your Rating</label>
+                                <div class="rating-input" id="rating-stars">
+                                    <span class="star" data-value="1">★</span>
+                                    <span class="star" data-value="2">★</span>
+                                    <span class="star" data-value="3">★</span>
+                                    <span class="star" data-value="4">★</span>
+                                    <span class="star" data-value="5">★</span>
+                                </div>
+                                <input type="hidden" id="rating-value" value="5">
+                            </div>
+                            <div class="form-group">
+                                <label data-i18n="reviewText">Your Opinion</label>
+                                <textarea id="review-content" rows="4" required placeholder="What do you think?" data-i18n-placeholder="phReview"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" data-i18n="btnSubmitReview">Submit Review</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container fade-in-section">
+                <h2 class="section-title" data-i18n="contactTitle">Get in Touch</h2>
+                <p class="section-subtitle" data-i18n="contactSubtitle">Have questions or suggestions for more topics?
+                    Let us know. <br> <a href="mailto:wearehereforyou111@gmail.com"
+                        class="direct-email">wearehereforyou111@gmail.com</a></p>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name" data-i18n="labelName">Full Name</label>
+                        <input type="text" id="name" required placeholder="Jane Doe" data-i18n-placeholder="phName">
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="labelEmail">Email Address</label>
+                        <input type="email" id="email" required placeholder="student@nursing.edu"
+                            data-i18n-placeholder="phEmail">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="labelMessage">Message</label>
+                        <textarea id="message" rows="5" required placeholder="How can we help?"
+                            data-i18n-placeholder="phMessage"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-i18n="btnSend">Send Message</button>
+                    <div id="contact-result" class="result-message hidden"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3><span data-i18n="logoPart1">ElderCare</span><span data-i18n="logoPart2">Hub</span></h3>
+                <p data-i18n="footerDesc">Empowering the next generation of nurses through simplified, structured
+                    learning.</p>
+                <p class="footer-email">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        style="vertical-align: middle; margin-right: 5px;">
+                        <rect width="20" height="16" x="2" y="4" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    <a href="mailto:wearehereforyou111@gmail.com">wearehereforyou111@gmail.com</a>
+                </p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footerLinks">Quick Links</h4>
+                <a href="#hero" data-i18n="navAbout">About</a>
+                <a href="#learning" data-i18n="navModules">Modules</a>
+                <a href="#projects" data-i18n="navProjects">Projects</a>
+                <a href="#reviews" data-i18n="navReviews">Reviews</a>
+                <a href="#" id="admin-login-btn" data-i18n="navAdminLogin">Admin Access</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p data-i18n="footerRights">&copy; 2026 ElderCare Learning Hub. All rights reserved.</p>
+                <p class="disclaimer" data-i18n="footerDisclaimer">Disclaimer: The content provided is for educational
+                    purposes for nursing students and does not substitute for professional medical advice, diagnosis, or
+                    treatment.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quiz Modal Overlay -->
+    <div id="quiz-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" aria-label="Close Modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-title">Quiz Title</h2>
+                <p class="modal-subtitle" data-i18n="modalSubtitle">Test your knowledge from the video.</p>
+            </div>
+            <div id="quiz-container">
+                <!-- Quiz questions injected here dynamically -->
+            </div>
+            <button id="submit-quiz" class="btn btn-primary" data-i18n="btnSubmitQuiz">Submit Answers</button>
+
+            <div id="quiz-results" class="hidden">
+                <h3 id="score-display"></h3>
+                <div id="feedback-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Script -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
